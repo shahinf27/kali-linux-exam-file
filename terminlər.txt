@@ -1,0 +1,92 @@
+admin
+password
+Linux
+access
+error
+windows
+hacker
+information
+flag1 = FLAG{completed}
+kernel
+shell
+Discovery
+Offer
+Request
+Acknowledge
+flag2 = FLAG{hacked}
+CLI
+backup
+restore
+recovery
+flag3 = FLAG{hacker}
+GUI
+update
+upgrade
+renew
+refresh
+keyboard
+mouse
+flag4 = FLAG{system_hacked}
+Dynamic
+Host
+Configuration
+Protocol
+Domain
+Name
+Server
+flag5 = FLAG{404_not_found}
+Adress
+Resolution
+Protocol
+Media
+Access
+Control
+flag6 = FLAG{200_OK}
+gathering
+enumeration
+privelege
+escalation
+exploit
+API
+HTTP Metodları
+GET
+POST
+flag7 = FLAG{data_exfilterated}
+PUT
+DELETE 	
+DNS
+JavaScript
+Cookie
+Token
+Same-Site
+flag8 = FLAG{data_breach}
+XSS
+HTTPOnlyFlag
+CDN
+Botnet
+Virus
+Worm
+Trojan
+flag9 = FLAG{Red_Team}
+Spyware
+Adware 
+Keylogger 
+Rootkit
+Botnet
+Logic Bomb
+Fileless Malware
+Man-in-the-Middle
+Cross-Site Scripting
+Cross-Site Request Forgery
+Session Hijacking
+DNS Spoofing
+ARP Poisoning
+Spear Phishing
+flag10 = FLAG{Backdoor_is_Successfull}
+Whaling
+Vishing 
+Smishing
+Dictionary Attack
+Credential Stuffing
+SQL Map
+Buffer Overflow
